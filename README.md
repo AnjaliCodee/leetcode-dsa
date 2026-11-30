@@ -1,5 +1,3 @@
-# leetcode-dsa
-My DSA practice- Leetcode solutions, patterns, and learnings.
 
 ## 📌 About This Repository
 
@@ -22,7 +20,7 @@ Every problem is approached with the intention of understanding **why the soluti
 
 This repository will continuously grow as I solve more problems and improve my problem-solving skills.
 
----
+
 
 ##
 Daily Goal: 📌  
