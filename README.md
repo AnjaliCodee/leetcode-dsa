@@ -37,7 +37,6 @@ The primary objectives of this repository are:
 9. Learn multiple approaches to the same problem.
 10. Build a publicly accessible reference for future revision.
 
----
 
 ##
 Strategy: 📈  
