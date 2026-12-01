@@ -22,11 +22,22 @@ This repository will continuously grow as I solve more problems and improve my p
 
 
 
-##
-Daily Goal: 📌  
--Minimum 2 or 3 problem solved per day.  
--Understand the logic behind every solution.  
--Revise previously solved problems. 
+# 🎯 Repository Goals
+
+The primary objectives of this repository are:
+
+1. Build strong fundamentals in **Data Structures and Algorithms**.
+2. Develop efficient problem-solving techniques.
+3. Practice writing clean and readable code.
+4. Understand different algorithmic patterns.
+5. Improve time and space complexity analysis.
+6. Prepare for coding interviews and technical assessments.
+7. Maintain a consistent daily coding practice.
+8. Track my progress throughout my DSA journey.
+9. Learn multiple approaches to the same problem.
+10. Build a publicly accessible reference for future revision.
+
+---
 
 ##
 Strategy: 📈  
