@@ -62,7 +62,7 @@ This helps understand:
 * Why the brute-force solution works.
 * Where the inefficiency comes from.
 
-### Step 3 — Identify the Pattern
+### Identify the Pattern
 
 
 🔥The Mission
