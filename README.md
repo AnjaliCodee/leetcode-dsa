@@ -38,11 +38,31 @@ The primary objectives of this repository are:
 10. Build a publicly accessible reference for future revision.
 
 
-##
-Strategy: 📈  
--Spend no more than 30 min struggling on single problem.   
--Study the pattern and write the code.  
--Start with the brute-force approach. 
+# 🏆 Learning Strategy
+
+My approach to solving problems follows a structured process.
+
+### Step 1 — Understand the Problem
+
+Before writing code:
+
+* Read the problem carefully.
+* Identify the input.
+* Identify the expected output.
+* Understand the constraints.
+* Check edge cases.
+
+### Step 2 — Think About Brute Force
+
+First determine the simplest possible solution.
+
+This helps understand:
+
+* What the problem is asking.
+* Why the brute-force solution works.
+* Where the inefficiency comes from.
+
+### Step 3 — Identify the Pattern
 
 
 🔥The Mission
