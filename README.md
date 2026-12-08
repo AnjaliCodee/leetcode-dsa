@@ -1,4 +1,3 @@
-
 ## 📌 About This Repository
 
 Welcome to my **LeetCode Solutions** repository! 🚀
@@ -61,8 +60,6 @@ This helps understand:
 * What the problem is asking.
 * Why the brute-force solution works.
 * Where the inefficiency comes from.
-
-### Identify the Pattern
 
 
 🔥The Mission
