@@ -6,14 +6,18 @@ class AssignCookies {
     public int findContentChildren(int[] g, int[] s) {
         Arrays.sort(g);
         Arrays.sort(s);
-        int child=0;
-        int cookie=0;
-        while(child<g.length && cookie<s.length){
-            if(s[cookie]>=g[child]){
-                child++;
+        int m=g.length,n=s.length;
+        int i=0, j=0,count=0;
+
+        while(i<m && j<n){
+            if(g[i]<=s[j]){
+                count++;
+                i++;
+                j++;
+            }else{
+            j++;
             }
-            cookie++;
         }
-        return child;
+        return count;
     }
 }
